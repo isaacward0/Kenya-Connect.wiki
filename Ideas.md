@@ -1,0 +1,1 @@
+Once people donate, they will have the option to share it on their social platforms.
