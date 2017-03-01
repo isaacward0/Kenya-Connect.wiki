@@ -1,3 +1,5 @@
-Welcome to the Kenya-Connect wiki!
 Project Plan:
 The first step is to finalize the two landing pages for Kenya Connect.  Once we get access to Kenya Connect's weebly, we will implement the two landing pages, and see what needs improvement on the website.  We will have to research many different topics, to see what attracts more audience, such as what is most aesthetically pleasing to the eye.  Overall, we plan to establish a much more appealing, efficient and organized website.  From there, we will start researching marketing techniques that can help Kenya Connect on their social platforms as well.  Hopefully, the improved website, and the better social media content will gain Kenya Connect a wider range of donors.  We will incorporate Hoot Suite, to study all the data, and to see what strategies are best for Kenya Connect's social platforms and website. 
+
+Ideas:
+Once one donates, they will have the option to share it on their social accounts
