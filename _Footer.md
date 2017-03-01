@@ -1,1 +1,0 @@
-For our landing pages, we would like to add the ability to share your donation with your personal social media to all contributors 
